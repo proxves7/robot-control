@@ -1,0 +1,6 @@
+The driver of controller is installed automatically after controller connects to the computer through the USB wire, and the installation process takes at least 30 seconds. When the installation is completed, the connecting signal of the PC will change from red to green. However, situation like failed connection may also occur. Here are the situations and solutions.
+
+1 If the window system is Windows10 or even higher, please run this software as an administrator. 
+2 If USB wire fails to connect to the controller , please reinsert or replace the USB wire.
+3 If USB wire fails to connect to the controller , please change computer USB port or replace USB wire or replace computer.
+4 If controller fails to supply power or in a insufficient power supply, please connect the controller to the power supply or charge the battery.
